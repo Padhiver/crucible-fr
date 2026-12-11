@@ -3090,12 +3090,16 @@
       "BarterMode": "Switch to Barter Trade",
       "Cancel": "Cancel Trade",
       "CancelConfirm": "Cancel this trade for every participant? Nothing will be exchanged.",
+      "CancelLoss": "{actor}'s disposition will be permanently reduced by {loss}.",
       "ConfigureTrader": "Configure Trader",
       "DirectMode": "Switch to Direct Trade",
       "EditCurrency": "Edit Currency Given",
       "Join": "Join Trade",
       "Remove": "Remove from Trade",
+      "Reset": "Reset Trade",
+      "ResetConfirm": "Clear all goods and checks from this trade?",
       "Restock": "Restock Now",
+      "RollCheck": "Make a barter check as {actor}",
       "Start": "Start Trade",
       "Unconfirm": "Withdraw Confirmation"
     },
@@ -3104,8 +3108,13 @@
       "Underpaid": "Traders Owe"
     },
     "DISPOSITION": {
-      "Label": "Disposition: {disposition}",
+      "Label": "Disposition",
+      "Meter": "Disposition: {disposition}",
       "Neutral": "Neutral"
+    },
+    "MODES": {
+      "Barter": "Barter Trade",
+      "Direct": "Direct Trade"
     },
     "PERSONALITY": {
       "Disliked": "Disliked",
@@ -3113,16 +3122,20 @@
       "Liked": "Liked",
       "Loathed": "Loathed",
       "Loved": "Loved",
-      "Unknown": "Unknown"
+      "Unknown": "Unknown",
+      "Unlearned": "Not yet learned by players"
     },
     "PRESETS": {
       "Alchemist": "Alchemist",
+      "Arcanist": "Arcanist",
       "Archetype": "Archetype Default ({preset})",
       "Armorer": "Armorer",
       "Bowyer": "Bowyer",
       "General": "General Goods",
+      "Jeweler": "Jeweler",
       "NoPreset": "No Preset",
       "None": "Not a Trader",
+      "Tailor": "Tailor",
       "Unknown": "Unknown ({id})",
       "Weaponsmith": "Weaponsmith"
     },
@@ -3130,13 +3143,21 @@
       "Buy": "Buy {pct}%",
       "Sell": "Sell {pct}%"
     },
+    "RETENTION": {
+      "Current": "This Trade",
+      "Hint": "The percentage of this trade's disposition gain that becomes permanent. A loss is permanent in full.",
+      "Lasting": "Permanent Change"
+    },
     "STATUSES": {
       "Active": "Trade in Progress",
       "ActiveWith": "Trade in Progress with {target}",
       "Cancelled": "Trade Cancelled",
       "Completed": "Trade Completed"
     },
+    "BarterChecks": "Barter Checks",
     "Bartering": "Bartering",
+    "CheckTitle": "Barter Check",
+    "CheckTried": "Tried by {actor}",
     "ConfirmedBy": "Confirmed by {user}",
     "CurrencyTransfer": "Currency {actor} gives to:",
     "DropItems": "Drag items here to give them to {actor}.",
@@ -3153,6 +3174,9 @@
     "Traders": "Traders",
     "ERRORS": {
       "ActiveTrade": "A trade is already in progress.",
+      "CheckBarter": "Only a trade with a merchant allows barter checks.",
+      "CheckSkill": "{skill} has already been tried in this trade.",
+      "CheckTaken": "{actor} has already made a barter check in this trade.",
       "ConfirmPermission": "You must own {actor} to confirm their side of the trade.",
       "DirectTrader": "A direct trade is between one trader and one target.",
       "Empty": "There is nothing to exchange in this trade.",
@@ -3160,9 +3184,10 @@
       "InsufficientCurrency": "{actor} cannot contribute {amount}.",
       "InsufficientQuantity": "{actor} has only {available} of {item} to offer.",
       "ItemUnavailable": "{item} is not available for trade from {actor}.",
-      "NoGM": "A Gamemaster must be connected to change the trade.",
+      "NoGM": "An active Gamemaster user must be present to broker trade.",
       "NotParticipant": "{actor} is not participating in this trade.",
       "NotSignatory": "{actor} gives and receives nothing in this trade, so need not confirm it.",
+      "PartyOnly": "You may start a trade only between your assigned character and another member of the party.",
       "Permission": "You cannot change that part of the trade.",
       "SameSide": "Items and currency must pass between opposite sides of the trade.",
       "SelectTrader": "Select which trader receives this item, or drop it onto that trader.",
