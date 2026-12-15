@@ -1780,20 +1780,20 @@
   },
   "CURRENCY_DENOMINATIONS": {
     "CP": {
-      "abbreviation": "CP",
-      "label": "Copper Pieces"
+      "abbreviation": "c",
+      "label": "Copper"
     },
     "GP": {
-      "abbreviation": "GP",
-      "label": "Gold Pieces"
+      "abbreviation": "g",
+      "label": "Gold"
     },
     "PP": {
-      "abbreviation": "PP",
-      "label": "Platinum Pieces"
+      "abbreviation": "p",
+      "label": "Platinum"
     },
     "SP": {
-      "abbreviation": "SP",
-      "label": "Silver Pieces"
+      "abbreviation": "s",
+      "label": "Silver"
     }
   },
   "DAMAGE": {
@@ -2813,6 +2813,7 @@
       "GroupEquipment": "Equipment Preparation",
       "GroupPreparation": "Actor Data Preparation",
       "GroupSpellcraft": "Spellcraft Preparation",
+      "GroupTrade": "Trading",
       "Register": "Register Hook Function"
     },
     "KEYWORDS": {
@@ -3101,6 +3102,7 @@
       "Restock": "Restock Now",
       "RollCheck": "Make a barter check as {actor}",
       "Start": "Start Trade",
+      "TradeWith": "Trade with {actor}",
       "Unconfirm": "Withdraw Confirmation"
     },
     "BALANCE": {
@@ -3160,7 +3162,7 @@
     "CheckTried": "Tried by {actor}",
     "ConfirmedBy": "Confirmed by {user}",
     "CurrencyTransfer": "Currency {actor} gives to:",
-    "DropItems": "Drag items here to give them to {actor}.",
+    "DropItems": "Drag items here to offer them from {actor}.",
     "DropTarget": "Drag an actor here to set the trade target.",
     "DropTraders": "Drag actors here to add traders.",
     "Funds": "Available Currency",
